@@ -1,4 +1,4 @@
-# superai-ss6-mh4-1-house-recognition
+# superai-ss6-mh4.1-house-recognition
 
 # 🏠 MH4.1 — House Recognition
 
